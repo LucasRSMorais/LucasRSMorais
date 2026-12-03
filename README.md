@@ -142,17 +142,19 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 
 ---
 
+
 ### 📊 Estatísticas
 
 <p align="center">
   <img
     alt="Estatísticas do GitHub"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=LucasRSMorais&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    height="200"
+    src="./profile/stats.svg"
   />
   <img
     alt="Linguagens mais utilizadas"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRSMorais&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
+    height="200"
+    src="./profile/top-langs.svg"
   />
 </p>
+
