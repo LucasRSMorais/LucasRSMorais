@@ -65,6 +65,14 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 />
 <img 
     align="left" 
+    alt="React" 
+    title="React"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+<img 
+    align="left" 
     alt="Vite.js" 
     title="Vite.js"
     width="30px" 
@@ -81,11 +89,11 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 />
 <img 
     align="left" 
-    alt="JQuery" 
-    title="JQuery"
+    alt="Python" 
+    title="Python"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 <img 
     align="left" 
@@ -105,6 +113,14 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 />
 <img 
     align="left" 
+    alt="Github Actions" 
+    title="Github Actions"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" 
+/>
+<img 
+    align="left" 
     alt="Figma" 
     title="Figma"
     width="30px" 
@@ -118,14 +134,6 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 
 
