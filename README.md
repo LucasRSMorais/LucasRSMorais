@@ -5,14 +5,14 @@
 Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de software web com HTML, PHP e JavaScript. Apaixonado por tecnologia desde sempre, utilizo minha experiência prática com atendimento ao público e inteligência emocional  para criar aplicações seguras e centradas nas necessidades reais do usuário. Entusiasta de Análise de Dados e Segurança da Informação.
 
 <p align="left">
-    <a href="https://github.com/LucasRSMorais?tab=repositories">
+    <a href="https://github.com/LucasRSMorais?tab=followers">
         <img 
             alt="Meu Reposítório" 
             title="Meu Repositório" 
             src="https://custom-icon-badges.demolab.com/badge/-Meu%20Repositório-blue?style=for-the-badge&logoColor=white&logo=repo"
         />
     </a>
-    <a href="www.linkedin.com/in/lucas-morais-gma"> 
+    <a href="https://www.linkedin.com/in/lucas-morais-gma">
         <img 
             alt="Perfil no Linkedin" 
             title="Perfil no Linkedin" 
@@ -144,19 +144,15 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=LucasRSMorais&show_icons=true&theme=tokyonight&include_all_commits&locale=pt-br" 
+<p align="center">
+  <img
+    alt="Estatísticas do GitHub"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=LucasRSMorais&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
   />
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRSMorais&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
+  <img
+    alt="Linguagens mais utilizadas"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRSMorais&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
   />
-
 </p>
