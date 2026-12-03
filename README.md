@@ -97,6 +97,14 @@ Estudante de Sistemas de Informação (UMC)  focado em desenvolvimento de softwa
 />
 <img 
     align="left" 
+    alt="Cloudflare" 
+    title="Cloudflare"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" 
+/>
+<img 
+    align="left" 
     alt="MySQL" 
     title="MySQL"
     width="30px" 
